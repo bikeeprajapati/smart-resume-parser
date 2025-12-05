@@ -8,3 +8,5 @@ scikit-learn
 numpy
 pydantic
 python-dotenv
+streamlit
+requests
